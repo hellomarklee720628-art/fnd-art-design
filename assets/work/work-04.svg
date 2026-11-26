@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" fill="none">
+  <rect width="1400" height="1050" fill="#F4F3EF"/>
+  <rect x="75" y="75" width="1250" height="900" fill="#ECEAE4" stroke="#111111" stroke-width="1" stroke-opacity="0.18"/>
+  <!-- Minimalist furniture elevation & ceramic object composition -->
+  <rect x="210" y="230" width="980" height="580" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <!-- Screen / wall panel -->
+  <rect x="300" y="300" width="380" height="420" fill="#E3E0D8" stroke="#111111" stroke-width="1.2"/>
+  <line x1="426" y1="300" x2="426" y2="720" stroke="#8A8A84" stroke-width="0.9"/>
+  <line x1="552" y1="300" x2="552" y2="720" stroke="#8A8A84" stroke-width="0.9"/>
+  <!-- Low timber tea table & vessel -->
+  <rect x="520" y="650" width="540" height="24" fill="#DFDCD3" stroke="#111111" stroke-width="1.2"/>
+  <rect x="560" y="674" width="24" height="86" fill="#DFDCD3" stroke="#111111" stroke-width="1"/>
+  <rect x="996" y="674" width="24" height="86" fill="#DFDCD3" stroke="#111111" stroke-width="1"/>
+  <circle cx="820" cy="596" r="46" fill="#ECEAE4" stroke="#111111" stroke-width="1.2"/>
+  <rect x="920" y="540" width="64" height="110" rx="2" fill="#E3E0D8" stroke="#111111" stroke-width="1.2"/>
+  <line x1="210" y1="760" x2="1190" y2="760" stroke="#111111" stroke-width="1"/>
+  <!-- Crosshairs -->
+  <path d="M115 110H143M129 96V124" stroke="#111111" stroke-width="1"/>
+  <path d="M1257 110H1285M1271 96V124" stroke="#111111" stroke-width="1"/>
+  <text x="115" y="160" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="16" letter-spacing="3">FND-04 · FF&amp;E / CURATION</text>
+  <rect x="1035" y="892" width="250" height="48" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <text x="1160" y="922" text-anchor="middle" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="15" letter-spacing="3">示例 / SAMPLE</text>
+</svg>

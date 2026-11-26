@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" fill="none">
+  <rect width="1080" height="1350" fill="#F4F3EF"/>
+  <rect x="70" y="70" width="940" height="1210" fill="#ECEAE4" stroke="#111111" stroke-width="1" stroke-opacity="0.18"/>
+  <!-- Boutique retail showroom facade & recessed display niche -->
+  <rect x="170" y="210" width="740" height="870" fill="#FAFAFA" stroke="#111111" stroke-width="1.2"/>
+  <rect x="240" y="290" width="320" height="710" fill="#E3E0D8" stroke="#111111" stroke-width="1.2"/>
+  <rect x="610" y="290" width="230" height="450" fill="#DFDCD3" stroke="#111111" stroke-width="1.2"/>
+  <line x1="650" y1="360" x2="800" y2="360" stroke="#111111" stroke-width="1.2"/>
+  <line x1="680" y1="360" x2="680" y2="610" stroke="#8A8A84" stroke-width="1"/>
+  <line x1="740" y1="360" x2="740" y2="570" stroke="#8A8A84" stroke-width="1"/>
+  <rect x="610" y="810" width="230" height="190" fill="#F4F3EF" stroke="#111111" stroke-width="1"/>
+  <!-- Mirror / portal circle -->
+  <circle cx="400" cy="540" r="95" fill="#FAFAFA" stroke="#111111" stroke-width="1.2"/>
+  <!-- Crosshairs -->
+  <path d="M110 110H138M124 96V124" stroke="#111111" stroke-width="1"/>
+  <path d="M942 110H970M956 96V124" stroke="#111111" stroke-width="1"/>
+  <text x="110" y="160" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="16" letter-spacing="3">FND-05 · RETAIL SHOWROOM</text>
+  <rect x="720" y="1196" width="250" height="48" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <text x="845" y="1226" text-anchor="middle" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="15" letter-spacing="3">示例 / SAMPLE</text>
+</svg>

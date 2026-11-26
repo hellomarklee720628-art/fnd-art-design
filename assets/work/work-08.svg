@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" fill="none">
+  <rect width="1080" height="1350" fill="#F4F3EF"/>
+  <rect x="70" y="70" width="940" height="1210" fill="#ECEAE4" stroke="#111111" stroke-width="1" stroke-opacity="0.18"/>
+  <!-- Mountain sanctuary pavilion roof & soft-furnishing composition -->
+  <path d="M160 440L540 240L920 440" fill="#DFDCD3" stroke="#111111" stroke-width="1.2"/>
+  <rect x="220" y="440" width="640" height="620" fill="#FAFAFA" stroke="#111111" stroke-width="1.2"/>
+  <!-- Framed mountain window -->
+  <rect x="310" y="510" width="460" height="310" fill="#E3E0D8" stroke="#111111" stroke-width="1"/>
+  <path d="M310 750L440 630L560 720L660 650L770 760V820H310V750Z" fill="#ECEAE4" stroke="#8A8A84" stroke-width="1"/>
+  <!-- Daybed & floor lamp -->
+  <rect x="290" y="910" width="400" height="58" fill="#DFDCD3" stroke="#111111" stroke-width="1.2"/>
+  <line x1="775" y1="690" x2="775" y2="1060" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="775" cy="675" r="24" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <line x1="120" y1="1060" x2="960" y2="1060" stroke="#111111" stroke-width="1"/>
+  <!-- Crosshairs -->
+  <path d="M110 110H138M124 96V124" stroke="#111111" stroke-width="1"/>
+  <path d="M942 110H970M956 96V124" stroke="#111111" stroke-width="1"/>
+  <text x="110" y="160" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="16" letter-spacing="3">FND-08 · RETREAT INTERIORS</text>
+  <rect x="720" y="1196" width="250" height="48" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <text x="845" y="1226" text-anchor="middle" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="15" letter-spacing="3">示例 / SAMPLE</text>
+</svg>

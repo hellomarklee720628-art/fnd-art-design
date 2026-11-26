@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#F2F1EE"/>
+  <rect x="56" y="56" width="688" height="888" stroke="#111111" stroke-width="1" stroke-opacity="0.18"/>
+  <circle cx="400" cy="355" r="102" fill="#E5E3DC" stroke="#111111" stroke-width="1.2"/>
+  <path d="M180 820C180 658 278 545 400 545C522 545 620 658 620 820" fill="#E5E3DC" stroke="#111111" stroke-width="1.2"/>
+  <rect x="260" y="210" width="280" height="440" stroke="#111111" stroke-width="0.7" stroke-dasharray="4 6" stroke-opacity="0.35"/>
+  <text x="90" y="110" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="14" letter-spacing="2.5">FND · DIRECTOR 02</text>
+  <rect x="494" y="866" width="218" height="42" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <text x="603" y="892" text-anchor="middle" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2">示例 / PORTRAIT</text>
+</svg>

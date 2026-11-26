@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上海枫鸟建筑室内设计有限公司 | FND-ART DESIGN</title>
+  <meta name="description" content="上海枫鸟建筑室内设计有限公司（FND-ART DESIGN）专注于商业空间、文化展陈、住宅全案与软装视觉设计。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#portfolio">跳至主要内容</a>
+
+  <!-- 顶部固定极简导航 -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="上海枫鸟建筑室内设计有限公司 首页">
+        <span class="brand-en">FND-ART DESIGN</span>
+        <span class="brand-zh">上海枫鸟</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#portfolio" class="nav-link" data-section="portfolio">作品集</a>
+        <a href="#about" class="nav-link" data-section="about">简介</a>
+        <a href="#services" class="nav-link" data-section="services">服务</a>
+        <a href="#team" class="nav-link" data-section="team">团队</a>
+        <a href="#contact" class="nav-link" data-section="contact">联系</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="打开菜单"
+      >
+        <span class="menu-toggle-text">目录</span>
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 手机端全屏抽屉导航 -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner container">
+      <div class="mobile-drawer-meta">
+        <span>FND-ART DESIGN</span>
+        <span>上海枫鸟建筑室内设计有限公司</span>
+      </div>
+      <nav class="mobile-nav" aria-label="移动端主导航">
+        <a href="#top" class="mobile-nav-link">00 / 首页精选</a>
+        <a href="#portfolio" class="mobile-nav-link">01 / 作品集</a>
+        <a href="#about" class="mobile-nav-link">02 / 公司简介</a>
+        <a href="#services" class="mobile-nav-link">03 / 服务内容</a>
+        <a href="#team" class="mobile-nav-link">04 / 团队介绍</a>
+        <a href="#contact" class="mobile-nav-link">05 / 联系我们</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p>hello@fnd-art-example.com（示例）</p>
+        <p>上海市静安区（示例）</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 00 首屏与精选画廊（作品优先） -->
+    <section id="top" class="hero section">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-title-group">
+            <p class="eyebrow">ARCHITECTURE · INTERIOR · EXHIBITION · FF&amp;E</p>
+            <h1 class="hero-title">上海枫鸟建筑室内设计有限公司</h1>
+            <p class="hero-subtitle-en">FND-ART DESIGN</p>
+          </div>
+
+          <div class="hero-aside">
+            <p class="hero-statement">
+              以克制的建筑几何、真实材质与光影秩序，构筑静谧而恒久的当代空间体验。<span class="sample-tag">示例</span>
+            </p>
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn-line">浏览全部作品</a>
+              <a href="#contact" class="btn-line btn-line-muted">项目咨询</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-header">
+          <span class="mono-label">SELECTED WORKS / 精选代表作（示例）</span>
+          <span class="mono-label">点击图片查看建筑档案与大图</span>
+        </div>
+
+        <div class="featured-grid" id="featured-grid" aria-live="polite">
+          <!-- 由 scripts/main.js 从 data/projects.json 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 设计作品集 -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-block">
+            <span class="section-index">01 / PORTFOLIO</span>
+            <h2 class="section-title">设计作品集</h2>
+          </div>
+          <p class="section-desc">
+            精选商业空间、文化展陈、住宅全案与软装陈设项目档案。以下均为排版占位作品，支持在 <code>data/projects.json</code> 与 <code>assets/work/</code> 中直接替换。<span class="sample-tag">示例</span>
+          </p>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="toolbar" aria-label="按项目类型筛选作品">
+          <!-- 由 scripts/main.js 动态渲染 -->
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite">
+          <!-- 由 scripts/main.js 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 公司简介 -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-block">
+            <span class="section-index">02 / STUDIO</span>
+            <h2 class="section-title">公司简介</h2>
+          </div>
+          <span class="sample-badge">内容标记：示例</span>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-lead">
+            <h3>
+              在建筑尺度与日常器物之间，寻找空间最安静、最精准的表达。<span class="sample-tag">示例</span>
+            </h3>
+          </div>
+          <div class="about-body">
+            <p>
+              上海枫鸟建筑室内设计有限公司（FND-ART DESIGN）立足上海，是一家专注于商业空间、文化展陈、当代私宅与软装视觉的建筑室内设计事务所（示例）。我们相信高级感并非源自材料的堆砌，而是结构逻辑、自然光影、留白比例与建造精度的统一。
+            </p>
+            <p>
+              自成立以来，团队坚持“一案一研”的深度工作方式，从前期场地测绘、概念推导、建筑与室内一体化深化，到施工落地驻场及软装陈设收尾，确保每一处细部节点都能经受时间审视（示例）。
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-grid" aria-label="事务所核心数据（示例）">
+          <div class="metric-item">
+            <span class="metric-value">2018</span>
+            <span class="metric-label">成立于上海（示例）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">60+</span>
+            <span class="metric-label">建成空间项目（示例）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">12</span>
+            <span class="metric-label">服务城市覆盖（示例）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">04</span>
+            <span class="metric-label">核心专业板块（示例）</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 服务内容 -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-block">
+            <span class="section-index">03 / SERVICES</span>
+            <h2 class="section-title">服务内容</h2>
+          </div>
+          <p class="section-desc">
+            提供从建筑立面改造、室内硬装深化到软装视觉顾问的全周期空间设计服务。<span class="sample-tag">示例</span>
+          </p>
+        </div>
+
+        <div class="services-list">
+          <article class="service-row">
+            <div class="service-num">01</div>
+            <div class="service-name">
+              <h3>商业空间设计</h3>
+              <span class="service-en">Commercial Architecture &amp; Retail（示例）</span>
+            </div>
+            <p class="service-detail">
+              涵盖品牌旗舰店、买手空间、精品咖啡馆、画廊餐厅与独立办公空间，兼顾品牌叙事力、商业坪效与空间辨识度（示例）。
+            </p>
+            <div class="service-scope">定位策略 / 平面规划 / 施工图深化（示例）</div>
+          </article>
+
+          <article class="service-row">
+            <div class="service-num">02</div>
+            <div class="service-name">
+              <h3>文化与展陈空间</h3>
+              <span class="service-en">Exhibition &amp; Cultural Pavilion（示例）</span>
+            </div>
+            <p class="service-detail">
+              面向美术馆、艺术机构、材料展厅及品牌快闪展陈，构建兼具叙事动线、专业洗墙照明与可变模数的展览空间（示例）。
+            </p>
+            <div class="service-scope">策展动线 / 展具系统 / 灯光顾问（示例）</div>
+          </article>
+
+          <article class="service-row">
+            <div class="service-num">03</div>
+            <div class="service-name">
+              <h3>私宅全案设计</h3>
+              <span class="service-en">Bespoke Residential Design（示例）</span>
+            </div>
+            <p class="service-detail">
+              针对城市大平层、历史老洋房与独栋别墅提供结构重组、隐蔽机电整合、定制木作及全流程驻场监理（示例）。
+            </p>
+            <div class="service-scope">全案设计 / 定制家具 / 施工监理（示例）</div>
+          </article>
+
+          <article class="service-row">
+            <div class="service-num">04</div>
+            <div class="service-name">
+              <h3>软装陈设与视觉顾问</h3>
+              <span class="service-en">FF&amp;E Curation &amp; Art Direction（示例）</span>
+            </div>
+            <p class="service-detail">
+              为完成硬装的空间注入恰如其分的家具、织物、当代艺术品与手工器物，并提供空间落成后的建筑摄影视觉指导（示例）。
+            </p>
+            <div class="service-scope">家具采购 / 艺术配饰 / 空间摄影（示例）</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 团队介绍 -->
+    <section id="team" class="section team-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-block">
+            <span class="section-index">04 / TEAM</span>
+            <h2 class="section-title">团队介绍</h2>
+          </div>
+          <span class="sample-badge">内容标记：示例</span>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-media">
+              <img src="./assets/team/member-01.svg" alt="林砚（示例）肖像占位图" loading="lazy">
+            </div>
+            <div class="team-meta">
+              <div class="team-name-row">
+                <h3>林砚（示例）</h3>
+                <span class="team-role">创始合伙人 / 主持建筑师</span>
+              </div>
+              <p class="team-bio">
+                毕业于建筑学院建筑学硕士专业，拥有十余年商业与文化建筑改造经验，主导事务所整体空间美学与结构逻辑把控（示例）。
+              </p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-media">
+              <img src="./assets/team/member-02.svg" alt="周序（示例）肖像占位图" loading="lazy">
+            </div>
+            <div class="team-meta">
+              <div class="team-name-row">
+                <h3>周序（示例）</h3>
+                <span class="team-role">合伙人 / 室内设计总监</span>
+              </div>
+              <p class="team-bio">
+                专注于材料节点构造、精细木作及住宅全案落地管理，致力于在极简视觉背后实现经久耐用的工艺细节（示例）。
+              </p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-media">
+              <img src="./assets/team/member-03.svg" alt="沈禾（示例）肖像占位图" loading="lazy">
+            </div>
+            <div class="team-meta">
+              <div class="team-name-row">
+                <h3>沈禾（示例）</h3>
+                <span class="team-role">软装陈设与视觉总监</span>
+              </div>
+              <p class="team-bio">
+                深耕家居设计、当代器物策展与空间照明营造，统筹项目最终的材质层次、艺术品配置与品牌视觉呈现（示例）。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 联系我们与项目咨询 -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-block">
+            <span class="section-index">05 / CONTACT</span>
+            <h2 class="section-title">联系我们</h2>
+          </div>
+          <span class="sample-badge">联系方式：示例</span>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p class="contact-intro">
+              欢迎垂询商业空间、文化展陈、私宅全案或软装合作项目。请填写右侧表单或通过以下方式与我们联络。<span class="sample-tag">示例</span>
+            </p>
+
+            <dl class="contact-details">
+              <div class="contact-row">
+                <dt>公司名称</dt>
+                <dd>上海枫鸟建筑室内设计有限公司（FND-ART DESIGN）</dd>
+              </div>
+              <div class="contact-row">
+                <dt>工作室地址（示例）</dt>
+                <dd>上海市静安区延平路 121 号建筑空间园区 B 座 302 室（示例）</dd>
+              </div>
+              <div class="contact-row">
+                <dt>项目咨询邮箱（示例）</dt>
+                <dd><a href="mailto:hello@fnd-art-example.com">hello@fnd-art-example.com（示例）</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>联系电话（示例）</dt>
+                <dd><a href="tel:+862100000000">+86 (021) 0000-0000（示例）</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>工作时间（示例）</dt>
+                <dd>周一至周五 09:30 – 18:30（预约制到访）（示例）</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="client-name">您的姓名 <span aria-hidden="true">*</span></label>
+                  <input
+                    id="client-name"
+                    name="name"
+                    type="text"
+                    placeholder="请输入姓名（示例：陈先生）"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label for="client-contact">电话或邮箱 <span aria-hidden="true">*</span></label>
+                  <input
+                    id="client-contact"
+                    name="contact"
+                    type="text"
+                    placeholder="方便我们联系您的方式"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label for="project-type">项目类型</label>
+                  <select id="project-type" name="projectType">
+                    <option value="商业空间">商业空间</option>
+                    <option value="展陈空间">展陈空间</option>
+                    <option value="住宅空间">住宅空间</option>
+                    <option value="软装视觉">软装视觉</option>
+                    <option value="其他空间咨询">其他空间咨询</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="project-area">预计面积（选填）</label>
+                  <input
+                    id="project-area"
+                    name="area"
+                    type="text"
+                    placeholder="例如：300 ㎡（示例）"
+                  >
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="project-brief">项目需求简述 <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="project-brief"
+                    name="message"
+                    rows="4"
+                    placeholder="请简述项目所在城市、空间现状、预算范围或期望落地时间……"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-solid">提交咨询</button>
+                <span class="form-note">当前为静态演示表单，暂不发送邮件。</span>
+              </div>
+            </form>
+
+            <!-- 提交成功状态：“已收到” -->
+            <div id="form-feedback" class="form-feedback" hidden aria-live="polite">
+              <span class="feedback-badge">STATUS / CONFIRMED</span>
+              <h3 class="feedback-title">已收到</h3>
+              <p class="feedback-text" id="feedback-summary">
+                已收到您的项目咨询信息，上海枫鸟建筑室内设计有限公司（FND-ART DESIGN）将在工作时间内查阅并与您联系（当前为本地演示状态）。
+              </p>
+              <button type="button" class="btn-line" id="form-reset-btn">再提交一条咨询</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>上海枫鸟建筑室内设计有限公司</strong>
+        <span>FND-ART DESIGN</span>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 上海枫鸟建筑室内设计有限公司 · All Rights Reserved</span>
+        <span>页面内标有“示例”的图文供替换演示使用</span>
+      </div>
+      <a href="#top" class="footer-top-link">返回顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- 作品大图与详细说明灯箱弹窗 -->
+  <div
+    class="project-modal"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <div class="modal-counter-group">
+          <span class="modal-code" id="modal-code">FND-01</span>
+          <span class="modal-counter" id="modal-counter">01 / 08</span>
+          <span class="sample-tag">示例</span>
+        </div>
+        <div class="modal-controls">
+          <button type="button" class="modal-nav-btn" id="modal-prev" aria-label="上一件作品">← 上一件</button>
+          <button type="button" class="modal-nav-btn" id="modal-next" aria-label="下一件作品">下一件 →</button>
+          <button type="button" class="modal-close-btn" id="modal-close" aria-label="关闭大图详情">关闭 ×</button>
+        </div>
+      </div>
+
+      <div class="modal-content-grid">
+        <div class="modal-media-pane">
+          <img id="modal-image" src="" alt="">
+        </div>
+
+        <div class="modal-info-pane">
+          <p class="modal-title-en" id="modal-title-en"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <dl class="modal-specs" id="modal-specs"></dl>
+
+          <div class="modal-description" id="modal-description"></div>
+
+          <div class="modal-highlights-block">
+            <h3 class="modal-subhead">空间与材质要点（示例）</h3>
+            <ul class="modal-highlights" id="modal-highlights"></ul>
+          </div>
+
+          <div class="modal-cta-row">
+            <button type="button" class="btn-solid" id="modal-inquire-btn">咨询类似项目</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./scripts/main.js" defer></script>
+</body>
+</html>

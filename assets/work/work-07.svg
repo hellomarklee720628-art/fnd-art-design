@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" fill="none">
+  <rect width="1400" height="1050" fill="#F4F3EF"/>
+  <rect x="75" y="75" width="1250" height="900" fill="#ECEAE4" stroke="#111111" stroke-width="1" stroke-opacity="0.18"/>
+  <!-- Duplex apartment spatial volume & mezzanine bridge -->
+  <rect x="200" y="210" width="1000" height="610" fill="#FAFAFA" stroke="#111111" stroke-width="1.2"/>
+  <rect x="200" y="210" width="460" height="290" fill="#E3E0D8" stroke="#111111" stroke-width="1"/>
+  <line x1="200" y1="500" x2="1200" y2="500" stroke="#111111" stroke-width="1" stroke-dasharray="6 6"/>
+  <!-- Mezzanine slab -->
+  <rect x="200" y="485" width="540" height="30" fill="#DFDCD3" stroke="#111111" stroke-width="1.2"/>
+  <!-- Riverview horizon & sculptural fireplace -->
+  <line x1="740" y1="620" x2="1200" y2="620" stroke="#8A8A84" stroke-width="1"/>
+  <rect x="860" y="310" width="90" height="510" fill="#ECEAE4" stroke="#111111" stroke-width="1.2"/>
+  <rect x="880" y="680" width="50" height="70" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <!-- Crosshairs -->
+  <path d="M115 110H143M129 96V124" stroke="#111111" stroke-width="1"/>
+  <path d="M1257 110H1285M1271 96V124" stroke="#111111" stroke-width="1"/>
+  <text x="115" y="160" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="16" letter-spacing="3">FND-07 · DUPLEX RESIDENCE</text>
+  <rect x="1035" y="892" width="250" height="48" fill="#FAFAFA" stroke="#111111" stroke-width="1"/>
+  <text x="1160" y="922" text-anchor="middle" fill="#111111" font-family="Inter, Noto Sans SC, sans-serif" font-size="15" letter-spacing="3">示例 / SAMPLE</text>
+</svg>
