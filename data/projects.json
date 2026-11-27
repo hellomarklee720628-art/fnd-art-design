@@ -1,210 +1,274 @@
 {
   "categories": [
     "全部",
+    "民宿精品酒店",
+    "总部办公空间",
     "商业空间",
-    "展陈空间",
-    "住宅空间",
-    "软装视觉"
+    "别墅全案设计"
   ],
   "projects": [
     {
-      "id": "jingan-gallery-cafe",
+      "id": "changan-tang-village-hotel",
       "code": "FND-01",
-      "title": "静安画廊咖啡厅空间（示例）",
-      "titleEn": "Jing'an Gallery Café (Sample)",
-      "category": "商业空间",
+      "title": "长安唐村-诗唐宿集",
+      "titleEn": "Chang'an Tang Village — Poetry Tang Hostel",
+      "category": "民宿精品酒店",
       "featured": true,
       "aspect": "wide",
-      "year": "2026",
-      "location": "中国 · 上海静安区（示例）",
-      "area": "420 ㎡",
-      "client": "某独立艺术咖啡品牌（示例）",
-      "scope": "建筑立面改造 / 室内全案 / 定制吧台",
-      "cover": "./assets/work/work-01.svg",
-      "summary": "以连续拱券柱廊重建街区界面，在咖啡日常与小型艺术展览之间建立克制、可变的留白秩序（示例）。",
+      "year": "2023",
+      "location": "中国 · 陕西西安长安唐镇",
+      "area": "4,500 ㎡",
+      "client": "天朗控股集团",
+      "scope": "建筑立面改造 / 室内全案 / 软装陈设",
+      "cover": "./assets/work/changan-tang-village/01.jpg",
+      "gallery": [
+        {
+          "src": "./assets/work/changan-tang-village/01.jpg",
+          "caption": "暮色入口接待亭与水景"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/02.jpg",
+          "caption": "青砖镂空景墙与诗唐宿集标识"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/03.jpg",
+          "caption": "合院巷道与接待厅入口"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/04.jpg",
+          "caption": "坡屋顶木格栅与艺术会客厅"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/05.jpg",
+          "caption": "南院《半入山》秦岭诗境画窗"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/06.jpg",
+          "caption": "温润棉麻起居厅与自然光影"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/07.jpg",
+          "caption": "老榆木雕花家具与客房细部"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/08.jpg",
+          "caption": "夯土艺术墙面与静谧卧房"
+        },
+        {
+          "src": "./assets/work/changan-tang-village/09.jpg",
+          "caption": "复式 Loft 斜口采光天窗与木梯"
+        }
+      ],
+      "summary": "以“唐韵村宿·诗境归心”为主题的秦岭山麓精品民宿酒店，融合盛唐风雅与关中田园烟火，用艺术点亮乡村。",
       "description": [
-        "项目位于上海静安老街区底层沿街空间（示例）。设计团队剥离原有繁复装饰，恢复建筑原始结构梁柱，并以三段等比拱券立面重新组织室内外的光线过渡。",
-        "中庭设置一块长达六米的莱姆石整体吧台，作为人流洄游的视觉锚点；四周白色艺术展墙保持净空与均匀洗墙照明，使空间可在咖啡运营与快闪策展之间灵活切换（示例）。"
+        "结合秦岭脚下长安区神禾原的乡野村色与终南山景，设计凸显传统长安民居土、木、砖、瓦、石的原生质感与肌理，将盛唐文化的雍容气度与村头田畔的诗意烟火相融，为宾客构筑兼具当代国际审美与东方文化基因的度假空间。",
+        "整体以“两纵两横”村巷格局串联接待大厅与三大主题合院：南院《半入山》以青色基调与“诗境画窗”呼应品山悟禅，一层嵌入临窗浴缸，二层横向画窗尽览秦岭朝雾晚霞；西院《浮云川》居高望远，东、西合院分呈“侘寂乡愁”与“古韵新风”两种软装表情；北院《初晴山房》围合完整大合院与共享茶室，北窗俯瞰唐道葱郁林荫。",
+        "客房涵盖复式套房、Loft 与开放式标间，通过斜口大天窗充分引入自然天光，并以独立洗手台中岛柔化空间分区，兼顾诗意居住体验与多元运营需求；自试运行以来广受好评，节假日一房难求。"
       ],
       "highlights": [
-        "天然米白莱姆石与拉丝不锈钢节点（示例）",
-        "连续拱券门洞引导自然采光纵深（示例）",
-        "可移动轨道系统支持季度展览布展（示例）"
+        "泥抹面艺术涂料、细砂夯土墙、敲边云砂棕石材与老榆木家具，还原关中民居岁月肌理",
+        "《半入山》《浮云川》《初晴山房》三大院落各具取景窗洞，将秦岭山峦与四季光影引入室内",
+        "Loft 多元起居尺度、斜口采光天窗与开放式独立中岛洗手台，兼顾度假仪式感与运营灵活度"
       ]
     },
     {
-      "id": "pudong-contemporary-exhibition",
+      "id": "lilanz-hq-building-13",
       "code": "FND-02",
-      "title": "浦东当代艺术展厅（示例）",
-      "titleEn": "Pudong Contemporary Exhibition Hall (Sample)",
-      "category": "展陈空间",
+      "title": "利郎（中国）集团总部13#董事运营楼",
+      "titleEn": "Lilang Group Head Office · Building 13",
+      "category": "总部办公空间",
       "featured": true,
       "aspect": "portrait",
-      "year": "2026",
-      "location": "中国 · 上海浦东新区（示例）",
-      "area": "1,180 ㎡",
-      "client": "某文化艺术基金会（示例）",
-      "scope": "空间规划 / 展陈流线 / 照明系统",
-      "cover": "./assets/work/work-02.svg",
-      "summary": "通过阶梯式错层展墙与漫反射天窗系统，营造接近美术馆级别的静谧观展尺度（示例）。",
+      "year": "2021",
+      "location": "中国 · 福建泉州",
+      "area": "7,000 ㎡",
+      "client": "利郎（中国）集团",
+      "scope": "室内全案 / 软装陈设",
+      "cover": "./assets/work/lilanz-hq-13/01.jpg",
+      "gallery": [
+        {
+          "src": "./assets/work/lilanz-hq-13/01.jpg",
+          "caption": "挑高纯白艺术大堂与自然光影"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/02.jpg",
+          "caption": "13# 董事运营楼红色玻璃建筑入口"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/03.jpg",
+          "caption": "大堂球体艺术装置与冲孔视觉墙"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/04.jpg",
+          "caption": "董事会楼层水波造型天花与山水会议室"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/05.jpg",
+          "caption": "参数化序列雕塑与线性艺术走廊"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/06.jpg",
+          "caption": "董事办公空间与异形水景窗洞"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/07.jpg",
+          "caption": "弧面透光玻璃接待休息区"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/08.jpg",
+          "caption": "现代极简洽谈室与雕塑陈设"
+        },
+        {
+          "src": "./assets/work/lilanz-hq-13/09.jpg",
+          "caption": "临窗轻办公交流角与绿植景致"
+        }
+      ],
+      "summary": "简约而时尚，既是一座艺术博物馆，亦是当代总部办公空间。创思于闽南文化与国际当代艺术，以不动声色的力量令人驻足凝思。",
       "description": [
-        "本案改造自原工业仓储空间（示例）。为了弱化单一大跨度带来的空旷感，我们在内部植入三组不同高度的错落体块，形成渐进式的观展叙事动线。",
-        "顶部天窗采用格栅漫反射构造，全天过滤刺眼直射光，仅保留柔和均匀的天光色温，让雕塑与架上作品在纯粹的白墙与微水泥地面间获得充分呼吸（示例）。"
+        "项目位于泉州利郎创意园区 13 号楼，涵盖接待大厅、各部门办公区、会议室、董事会成员办公室，以及员工餐厅、健身中心、乒乓球中心与游泳中心等多元功能。设计立足闽南地域人文、着眼国际前沿视野，以绿色健康与人性化为准则，通过丰富的平面秩序打破传统办公的单调感，于繁华与静穆之间塑就独特企业风骨。",
+        "秉承利郎“简约而不简单”的品牌核心理念，设计以“未来之魂”为主题，以服装设计的一针一线为意象线索，结合品牌三十年历史与文化基因，将“艺术博物馆”的气质引入办公日常——从“取舍之间，彰显智慧”到“多则惑，少则明”，最终归于“世界无界，心荣则荣”的精神境界。",
+        "空间营造融汇东方传统美学与西方当代理念，以纯净白墙、流动曲面、雕塑装置与镜面光影，赋予总部大楼兼具未来时空感与东方留白意境的艺术表达，诠释“简至雅，雅则生趣；空至静，静则生灵”。"
       ],
       "highlights": [
-        "6.8 米挑高漫反射格栅采光顶（示例）",
-        "隐形踢脚与无框门洞细部收口（示例）",
-        "恒湿恒温展陈级设备隐蔽整合（示例）"
+        "以“艺术博物馆”与“未来之魂”为设计主轴，将服装工艺的一针一线转译为建筑构造与艺术装置",
+        "融合闽南地域美学与国际极简主义，以纯白曲面、冲孔光影与雕塑陈设建立高辨识度总部形象",
+        "统筹董事办公、会议接待与餐饮健身等复合功能，实现人性化生态办公与品牌精神的统一"
       ]
     },
     {
-      "id": "suzhou-creek-residence",
+      "id": "little-red-man-seafood-hotpot",
       "code": "FND-03",
-      "title": "苏州河畔极简私宅（示例）",
-      "titleEn": "Suzhou Creek Minimal Residence (Sample)",
-      "category": "住宅空间",
+      "title": "小红人海鲜火锅餐厅",
+      "titleEn": "Little Red Man Seafood Hot Pot",
+      "category": "商业空间",
       "featured": true,
       "aspect": "wide",
-      "year": "2025",
-      "location": "中国 · 上海苏州河沿岸（示例）",
-      "area": "310 ㎡",
-      "client": "私人藏家业主（示例）",
-      "scope": "建筑改造 / 室内设计 / 定制木作",
-      "cover": "./assets/work/work-03.svg",
-      "summary": "打开双层挑空窗景引入河岸天光，以悬挑折线楼梯串联起居、阅读与私人艺术收藏区（示例）。",
+      "year": "2023",
+      "location": "中国 · 福建泉州晋江利郎创意园",
+      "area": "1,700 ㎡",
+      "client": "利郎（中国）集团",
+      "scope": "建筑立面改造 / 室内全案 / 软装陈设",
+      "cover": "./assets/work/little-red-man-hotpot/01.jpg",
+      "gallery": [
+        {
+          "src": "./assets/work/little-red-man-hotpot/01.jpg",
+          "caption": "暮色建筑立面、玻璃砖幕墙与水景栈道"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/02.jpg",
+          "caption": "入口庭院景观与《小红人》标识雕塑"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/03.jpg",
+          "caption": "壹层《悦动》前厅陈文令《小红人》雕塑"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/04.jpg",
+          "caption": "入口接待玄关与艺术装置动线"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/05.jpg",
+          "caption": "壹层散座用餐大厅与雕塑木柱"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/06.jpg",
+          "caption": "贰层《悦静》水波纹天花廊道与垂挂小红人"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/07.jpg",
+          "caption": "贰层室内山水置石庭院与发光玻璃砖墙"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/08.jpg",
+          "caption": "贰层复古压花玻璃半开放弧形包厢"
+        },
+        {
+          "src": "./assets/work/little-red-man-hotpot/09.jpg",
+          "caption": "叁层《悦禅》VIP 宴请包厢与茶叙空间"
+        }
+      ],
+      "summary": "于晋江利郎创意园，以当代艺术家陈文令《小红人》雕塑系列串联三层空间，在当代艺术与港式海鲜火锅的市井烟火之间牵起一条动人的“红线”。",
       "description": [
-        "住宅原为两套独立老式跃层公寓（示例）。设计打破中间隔墙后重新整合动线，将最完整的南向挑空留给起居厅与书房，以极细钢框落地格窗框定苏州河畔的四季光影。",
-        "悬浮于白墙一侧的折板楼梯采用哑光烟熏橡木包覆，兼作空间雕塑；所有收纳体量均退入墙体平面之内，保持日常居住的整洁与安静（示例）。"
+        "项目坐落于“半城烟火半城仙”的泉州晋江利郎创意园，定位港式海鲜火锅餐厅。设计从建筑立面改造延伸至室内全案，结合自然光影与水木借景，以陈文令创作的《小红人》雕塑系列作为空间情绪的“镜像”，围绕“悦”字立意铺陈出“一层悦动、二层悦静、三层悦禅”三重递进境界。",
+        "壹层“悦动”对应开放前厅与散座区域，入口水景平台置入《别开异境》小红人雕塑，以明快灵动的艺术气场呼应热气腾腾的市井烟火，山石意境吧台与户外水木相映成趣；贰层“悦静”为半开放包间区，以当代造景手法融入泉州水、岸、花意象与静思姿态的小红人装置，于喧闹欢聚中保持怡然从容的边界。",
+        "叁层“悦禅”专为 VIP 宴请与私密聚会打造，结合更具空灵与哲思气质的小红人作品，通过胡桃木饰面、艺术肌理涂料、黑古铜屏风与复古压花玻璃，在光影流转间营造沉静雅致的禅意场域，完成艺术与美食共叙的空间闭环。"
       ],
       "highlights": [
-        "双层挑空钢框窗景与遮阳系统（示例）",
-        "全隐藏式壁柜与极简门扇（示例）",
-        "原木与艺术微水泥的温润对比（示例）"
+        "以艺术家陈文令《小红人》雕塑系列贯穿三层空间，演绎“悦动、悦静、悦禅”三重情绪境界",
+        "立面融合闽南燕尾脊意象、发光玻璃砖幕墙与镜面水景栈道，塑造强辨识度艺术餐饮地标",
+        "胡桃木墙板、艺术肌理涂料、黑古铜屏风、水波纹天花与复古压花玻璃，交融市井烟火与高阶禅意"
       ]
     },
     {
-      "id": "songjiang-academy-curation",
+      "id": "quanzhou-baoshan-garden-villa",
       "code": "FND-04",
-      "title": "松江书院软装陈设（示例）",
-      "titleEn": "Songjiang Academy FF&E Curation (Sample)",
-      "category": "软装视觉",
-      "featured": false,
-      "aspect": "standard",
-      "year": "2025",
-      "location": "中国 · 上海松江区（示例）",
-      "area": "560 ㎡",
-      "client": "某人文书院机构（示例）",
-      "scope": "软装策划 / 家具定制 / 器物陈设",
-      "cover": "./assets/work/work-04.svg",
-      "summary": "以低矮尺度的白蜡木长桌、手工麻织屏风与素烧器物，重构东方静读空间的精神仪式感（示例）。",
-      "description": [
-        "在不改动原建筑硬装的前提下，软装团队围绕“静读与茶叙”主题定制整套可移动家具与陈设体系（示例）。",
-        "器物选品严格控制色彩饱和度，以生宣纸灯具、黑陶花器、亚麻布艺与天然石材托盘建立触觉层次，让使用者在细节触摸中感受空间温度（示例）。"
-      ],
-      "highlights": [
-        "专属定制榫卯白蜡木阅读家具系列（示例）",
-        "手工亚麻与纸编屏风隔断（示例）",
-        "国内独立陶艺师限量器物陈设（示例）"
-      ]
-    },
-    {
-      "id": "wukang-boutique-showroom",
-      "code": "FND-05",
-      "title": "武康路买手店空间（示例）",
-      "titleEn": "Wukang Road Boutique Showroom (Sample)",
-      "category": "商业空间",
-      "featured": false,
+      "title": "泉州宝珊花园别墅",
+      "titleEn": "Quanzhou Baoshan Garden Villa",
+      "category": "别墅全案设计",
+      "featured": true,
       "aspect": "portrait",
-      "year": "2025",
-      "location": "中国 · 上海徐汇区（示例）",
-      "area": "260 ㎡",
-      "client": "某独立设计师服饰集合店（示例）",
-      "scope": "门头改造 / 室内设计 / 展架系统",
-      "cover": "./assets/work/work-05.svg",
-      "summary": "在历史风貌街区中以克制的洞石壁龛与细框金属陈列架，打造安静如画廊的零售体验（示例）。",
+      "year": "2018",
+      "location": "中国 · 福建泉州",
+      "area": "1,750 ㎡",
+      "client": "利郎集团 CEO 私人别墅",
+      "scope": "建筑立面改造 / 庭院景观 / 室内全案 / 软装陈设 / 艺术品顾问",
+      "cover": "./assets/work/quanzhou-baoshan-villa/01.jpg",
+      "gallery": [
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/01.jpg",
+          "caption": "临庭院餐厅、玉兰纹石材地面与雕塑感餐桌"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/02.jpg",
+          "caption": "别墅建筑立面、迎客松与下沉式泳池庭院"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/03.jpg",
+          "caption": "清水混凝土庭院连桥与枯山水景"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/04.jpg",
+          "caption": "挑空客厅与蔡国强定制火药画《玉兰花》"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/05.jpg",
+          "caption": "艺术起居区与达明·赫斯特《黄蝴蝶》"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/06.jpg",
+          "caption": "纯白流线雕塑旋转楼梯俯瞰视角"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/07.jpg",
+          "caption": "中式宴请餐厅与现代艺术品陈设"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/08.jpg",
+          "caption": "孔雀蓝金六角马赛克客卫细部"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/09.jpg",
+          "caption": "深蓝声学私人影音室"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/10.jpg",
+          "caption": "光影私密 SPA 康养空间与枝形灯艺"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/11.jpg",
+          "caption": "私密 SPA 空间洗漱台与六角石材拼花"
+        }
+      ],
+      "summary": "做一生有烟火味的“白日梦”——为三代同堂定制的艺术宅邸，以孔雀与玉兰意象串联庭院生活、顶级当代艺术收藏与雅致日常。",
       "description": [
-        "面对紧凑的纵深布局（示例），我们通过一面通高弧形镜面门洞拓展空间延伸感，并利用墙体厚度开凿多个几何比例严谨的壁龛用于陈列鞋包与香氛。",
-        "服装吊挂系统全部采用细径热镀锌钢杆与现场现浇水磨石基座，让商品本身成为空间唯一的色彩焦点（示例）。"
+        "本案为利郎集团 CEO 定制的私人别墅，历时三年设计建造，旨在将极致的当代艺术氛围引入三代同堂的日常起居。设计以国际化视野重构东方时尚生活方式，提取象征富贵祥和的孔雀蓝与玉兰花纹样作为贯穿空间的主题符号。",
+        "团队特邀国际艺术大师蔡国强先生为挑空客厅定制大型火药画《玉兰花》以呼应空间主题，同时收藏达明·赫斯特《黄蝴蝶》及多位国际当代艺术家作品，让艺术品并非孤立陈列，而是与建筑尺度、家具形态及家庭生活自然共生。",
+        "空间布局充分强调庭院生活体验，将西厨与中西餐厅沿清晰几何轴线与户外景观无缝衔接，无论是日常小聚还是家族盛宴皆能兼顾中式温情与西式浪漫；地下空间亦整合私人影音室与光影 SPA 康养区，全方位满足三代人的多元生活意趣。"
       ],
       "highlights": [
-        "自然米黄洞石壁龛与试衣区体块（示例）",
-        "模块化可调陈列五金系统（示例）",
-        "历史老洋房底层防潮与声学优化（示例）"
-      ]
-    },
-    {
-      "id": "lingang-material-pavilion",
-      "code": "FND-06",
-      "title": "临港建筑材料馆（示例）",
-      "titleEn": "Lingang Architectural Material Pavilion (Sample)",
-      "category": "展陈空间",
-      "featured": false,
-      "aspect": "wide",
-      "year": "2024",
-      "location": "中国 · 上海临港新片区（示例）",
-      "area": "1,650 ㎡",
-      "client": "某新型建材研发中心（示例）",
-      "scope": "建筑室内一体化 / 展陈系统 / 导视视觉",
-      "cover": "./assets/work/work-06.svg",
-      "summary": "外露式钢桁架天顶结合图书馆式材料样板档案墙，实现工程技术感与建筑美学的统一（示例）。",
-      "description": [
-        "空间旨在向建筑师与开发商展示两千余种石材、金属、玻璃与再生环保板材（示例）。我们以“建筑图书馆”为原型，设置等距模数化样本架，每块材料皆可抽拉对比。",
-        "上方大跨度钢结构桁架直接裸露，呼应临港开放的工业气质，同时通过冷静的灰白地面将其归拢进高度理性的秩序网格（示例）。"
-      ],
-      "highlights": [
-        "3.6 米模数化抽拉样本档案墙（示例）",
-        "钢结构桁架与专业线性洗墙照明（示例）",
-        "中英双语极简丝网印导视系统（示例）"
-      ]
-    },
-    {
-      "id": "west-bund-duplex",
-      "code": "FND-07",
-      "title": "西岸江景复式公寓（示例）",
-      "titleEn": "West Bund Riverview Duplex (Sample)",
-      "category": "住宅空间",
-      "featured": false,
-      "aspect": "standard",
-      "year": "2024",
-      "location": "中国 · 上海徐汇滨江（示例）",
-      "area": "380 ㎡",
-      "client": "年轻建筑师夫妇家庭（示例）",
-      "scope": "空间重构 / 室内全案 / 灯光设计",
-      "cover": "./assets/work/work-07.svg",
-      "summary": "以贯穿两层的雕塑感壁炉体块为轴心，串联起江景客厅、二层空中走廊与静谧主卧套房（示例）。",
-      "description": [
-        "原户型二层夹层进深压抑（示例）。方案退让局部楼板形成竖向采光井，并在客厅中心置入一座竖向通高的艺术石膏壁炉体块，同时解决结构承重、设备管井与视觉焦点三大课题。",
-        "整体色调控制在暖白与浅灰阶之间，夜晚通过隐蔽式洗墙灯与落地阅读灯构建低照度、高层次的居家光环境（示例）。"
-      ],
-      "highlights": [
-        "两层通高垂直采光井与空中连廊（示例）",
-        "2700K 无主灯低眩光照明体系（示例）",
-        "整石切割岛台与一体化隐形厨房（示例）"
-      ]
-    },
-    {
-      "id": "anji-mountain-retreat",
-      "code": "FND-08",
-      "title": "安吉山居精品民宿软装（示例）",
-      "titleEn": "Anji Mountain Retreat Interiors (Sample)",
-      "category": "软装视觉",
-      "featured": false,
-      "aspect": "portrait",
-      "year": "2024",
-      "location": "中国 · 浙江安吉竹海（示例）",
-      "area": "840 ㎡",
-      "client": "某精品度假酒店集团（示例）",
-      "scope": "软装全案 / 艺术品配饰 / 空间视觉拍摄",
-      "cover": "./assets/work/work-08.svg",
-      "summary": "以自然框景呼应山林雾气，通过棉麻织物、原石茶台与手工竹编灯具实现与自然共栖的度假质感（示例）。",
-      "description": [
-        "围绕山居十二间独立客房与公共茶室展开软装与视觉整体营造（示例）。设计避免过度符号化的乡土元素，而是提取竹节的挺拔线条与山石的哑光肌理。",
-        "每间客房均对应山景窗洞配置低矮坐榻与极简落地灯，在黄昏与晨雾时刻呈现出接近美术馆静物画般的宁静画面（示例）。"
-      ],
-      "highlights": [
-        "天然亚麻、粗陶与原木的质朴肌理（示例）",
-        "结合取景窗洞定制观景卧榻尺度（示例）",
-        "全套品牌视觉陈列与艺术品采购（示例）"
+        "特邀蔡国强定制大型火药画《玉兰花》，并融入达明·赫斯特《黄蝴蝶》等国际当代艺术收藏",
+        "核心餐厨区与泳池庭院、清水混凝土景观连桥无缝衔接，兼顾日常温情与家族宴请仪式感",
+        "以孔雀与玉兰纹样贯穿室内全案，涵盖挑空客厅、雕塑旋转楼梯、私家影院与沉浸式 SPA 空间"
       ]
     }
   ]

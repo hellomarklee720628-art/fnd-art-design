@@ -7,6 +7,7 @@
     activeCategory: '全部',
     filteredProjects: [],
     activeModalIndex: -1,
+    activePhotoIndex: 0,
     lastFocusedElement: null,
   };
 
@@ -32,6 +33,11 @@
     modalCode: document.getElementById('modal-code'),
     modalCounter: document.getElementById('modal-counter'),
     modalImage: document.getElementById('modal-image'),
+    modalPhotoPrev: document.getElementById('modal-photo-prev'),
+    modalPhotoNext: document.getElementById('modal-photo-next'),
+    modalPhotoCaption: document.getElementById('modal-photo-caption'),
+    modalPhotoCounter: document.getElementById('modal-photo-counter'),
+    modalThumbs: document.getElementById('modal-thumbs'),
     modalTitleEn: document.getElementById('modal-title-en'),
     modalTitle: document.getElementById('modal-title'),
     modalSummary: document.getElementById('modal-summary'),
@@ -98,7 +104,7 @@
   function renderFeatured() {
     if (!els.featuredGrid) return;
     els.featuredGrid.innerHTML = '';
-    const featured = state.projects.filter((p) => p.featured).slice(0, 3);
+    const featured = state.projects.filter((p) => p.featured).slice(0, 4);
     featured.forEach((project) => {
       els.featuredGrid.appendChild(createWorkCard(project, true));
     });
@@ -151,7 +157,7 @@
 
     if (state.filteredProjects.length === 0) {
       const empty = document.createElement('p');
-      empty.textContent = '当前分类下暂无项目（示例）。';
+      empty.textContent = '当前分类下暂无项目。';
       els.portfolioGrid.appendChild(empty);
       return;
     }
@@ -165,11 +171,86 @@
     return state.filteredProjects.length > 0 ? state.filteredProjects : state.projects;
   }
 
+  function getProjectGallery(project) {
+    if (Array.isArray(project.gallery) && project.gallery.length > 0) {
+      return project.gallery;
+    }
+    return [{ src: project.cover, caption: project.title }];
+  }
+
+  function renderModalPhoto(project, photoIndex) {
+    const gallery = getProjectGallery(project);
+    const total = gallery.length;
+    const idx = ((photoIndex % total) + total) % total;
+    state.activePhotoIndex = idx;
+
+    const item = gallery[idx];
+    const caption = item.caption || project.title;
+
+    els.modalImage.src = item.src;
+    els.modalImage.alt = `${project.title} — ${caption}`;
+    if (els.modalPhotoCaption) {
+      els.modalPhotoCaption.textContent = caption;
+    }
+    if (els.modalPhotoCounter) {
+      els.modalPhotoCounter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    }
+
+    const hasMultiple = total > 1;
+    if (els.modalPhotoPrev) els.modalPhotoPrev.hidden = !hasMultiple;
+    if (els.modalPhotoNext) els.modalPhotoNext.hidden = !hasMultiple;
+    if (els.modalThumbs) els.modalThumbs.hidden = !hasMultiple;
+
+    if (els.modalThumbs && hasMultiple) {
+      const thumbButtons = els.modalThumbs.querySelectorAll('.modal-thumb-btn');
+      thumbButtons.forEach((btn, i) => {
+        const isActive = i === idx;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-selected', String(isActive));
+        if (isActive) {
+          btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      });
+    }
+  }
+
+  function stepModalPhoto(delta) {
+    const pool = getModalPool();
+    const project = pool[state.activeModalIndex];
+    if (!project) return;
+    renderModalPhoto(project, state.activePhotoIndex + delta);
+  }
+
   function renderModalContent(project, index, total) {
     els.modalCode.textContent = project.code;
     els.modalCounter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
-    els.modalImage.src = project.cover;
-    els.modalImage.alt = `${project.title} 高清大图`;
+
+    const gallery = getProjectGallery(project);
+    if (els.modalThumbs) {
+      els.modalThumbs.innerHTML = '';
+      gallery.forEach((item, i) => {
+        const thumbBtn = document.createElement('button');
+        thumbBtn.type = 'button';
+        thumbBtn.className = 'modal-thumb-btn';
+        thumbBtn.setAttribute('role', 'option');
+        thumbBtn.setAttribute('aria-selected', String(i === 0));
+        thumbBtn.setAttribute('aria-label', `查看第 ${i + 1} 张图片：${item.caption || project.title}`);
+
+        const thumbImg = document.createElement('img');
+        thumbImg.src = item.src;
+        thumbImg.alt = item.caption || `${project.title} 缩略图 ${i + 1}`;
+        thumbImg.loading = 'lazy';
+
+        thumbBtn.appendChild(thumbImg);
+        thumbBtn.addEventListener('click', () => {
+          renderModalPhoto(project, i);
+        });
+        els.modalThumbs.appendChild(thumbBtn);
+      });
+    }
+
+    renderModalPhoto(project, 0);
+
     els.modalTitleEn.textContent = project.titleEn || '';
     els.modalTitle.textContent = project.title;
     els.modalSummary.textContent = project.summary;
@@ -332,6 +413,8 @@
     els.modalBackdrop?.addEventListener('click', closeProjectModal);
     els.modalPrev?.addEventListener('click', () => stepProjectModal(-1));
     els.modalNext?.addEventListener('click', () => stepProjectModal(1));
+    els.modalPhotoPrev?.addEventListener('click', () => stepModalPhoto(-1));
+    els.modalPhotoNext?.addEventListener('click', () => stepModalPhoto(1));
 
     els.modalInquireBtn?.addEventListener('click', () => {
       const pool = getModalPool();
@@ -355,8 +438,8 @@
     document.addEventListener('keydown', (e) => {
       if (!els.modal.hidden) {
         if (e.key === 'Escape') closeProjectModal();
-        if (e.key === 'ArrowLeft') stepProjectModal(-1);
-        if (e.key === 'ArrowRight') stepProjectModal(1);
+        if (e.key === 'ArrowLeft') stepModalPhoto(-1);
+        if (e.key === 'ArrowRight') stepModalPhoto(1);
         return;
       }
       if (e.key === 'Escape' && els.mobileDrawer?.classList.contains('is-open')) {
