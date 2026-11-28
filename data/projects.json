@@ -212,11 +212,11 @@
       "area": "1,750 ㎡",
       "client": "利郎集团 CEO 私人别墅",
       "scope": "建筑立面改造 / 庭院景观 / 室内全案 / 软装陈设 / 艺术品顾问",
-      "cover": "./assets/work/quanzhou-baoshan-villa/01.jpg",
+      "cover": "./assets/work/quanzhou-baoshan-villa/05.jpg",
       "gallery": [
         {
-          "src": "./assets/work/quanzhou-baoshan-villa/01.jpg",
-          "caption": "临庭院餐厅、玉兰纹石材地面与雕塑感餐桌"
+          "src": "./assets/work/quanzhou-baoshan-villa/05.jpg",
+          "caption": "艺术起居区与达明·赫斯特《黄蝴蝶》"
         },
         {
           "src": "./assets/work/quanzhou-baoshan-villa/02.jpg",
@@ -227,16 +227,16 @@
           "caption": "清水混凝土庭院连桥与枯山水景"
         },
         {
+          "src": "./assets/work/quanzhou-baoshan-villa/06.jpg",
+          "caption": "纯白流线雕塑旋转楼梯俯瞰视角"
+        },
+        {
           "src": "./assets/work/quanzhou-baoshan-villa/04.jpg",
           "caption": "挑空客厅与蔡国强定制火药画《玉兰花》"
         },
         {
-          "src": "./assets/work/quanzhou-baoshan-villa/05.jpg",
-          "caption": "艺术起居区与达明·赫斯特《黄蝴蝶》"
-        },
-        {
-          "src": "./assets/work/quanzhou-baoshan-villa/06.jpg",
-          "caption": "纯白流线雕塑旋转楼梯俯瞰视角"
+          "src": "./assets/work/quanzhou-baoshan-villa/01.jpg",
+          "caption": "临庭院餐厅、玉兰纹石材地面与雕塑感餐桌"
         },
         {
           "src": "./assets/work/quanzhou-baoshan-villa/07.jpg",
@@ -247,12 +247,12 @@
           "caption": "孔雀蓝金六角马赛克客卫细部"
         },
         {
-          "src": "./assets/work/quanzhou-baoshan-villa/09.jpg",
-          "caption": "深蓝声学私人影音室"
-        },
-        {
           "src": "./assets/work/quanzhou-baoshan-villa/10.jpg",
           "caption": "光影私密 SPA 康养空间与枝形灯艺"
+        },
+        {
+          "src": "./assets/work/quanzhou-baoshan-villa/09.jpg",
+          "caption": "深蓝声学私人影音室"
         },
         {
           "src": "./assets/work/quanzhou-baoshan-villa/11.jpg",
